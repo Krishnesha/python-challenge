@@ -1,0 +1,6 @@
+#Create a python program that takes user input and prints it 
+
+user_input = input("Enter Something:")
+
+# Print the input 
+print("You Entered:", user_input)
